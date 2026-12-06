@@ -1,0 +1,99 @@
+#header {
+  width: 100%;
+  height: 100px;
+  border: 1px solid black;
+}
+#logo{
+  width: 22%;
+  height: 98px;
+  border: 1px solid yellow;
+  float: left;
+
+}
+#logo img{
+  width: 100%;
+  height: 100%;
+}
+
+#companyTitle{
+  font-weight: bold;
+  font-size: 24px;
+  color: black;
+  padding: 30px;
+  text-align: Center;
+  font-family:  Times;
+}
+
+#navigation {
+  width: 100%;
+  height: 50px;
+  text-align: center;
+   
+ }
+#nav{
+  color:  #ff99dd;
+  font-weight: bold;
+  background-color: black;
+}
+#na{
+  color: black;
+}
+
+ 
+ #navigation a{
+  background-color:  #ff99dd;
+  padding: 3px;
+  border: 1px solid black;
+  text-decoration: none;
+  margin: 3px;
+  border-radius: 5px 0px;
+ }
+
+#navigation a:hover{
+  background-color:  #ffc34d;
+  padding: 3px;
+  border: 2px solid  #ff99dd;
+  text-decoration: none;
+  color:black;
+  border-radius: 5px 0px;
+ }
+ 
+#container{
+  margin-top: 6px;
+  width: 100%;
+  height: 300px;
+  border: 1px solid black;
+  background-image: url("img/maybelline.jpg");
+}
+
+#subcontainer {
+  margin-top: 50px;
+  margin-left: 250px;
+  padding: 20px;
+  width: 65%;
+  height: 250px;
+  border: 1px solid green;
+  border-radius: 20px 0px;
+	background-color: #ffb3b3;
+}
+
+#subcontainerforproduct {
+  margin-top: 50px;
+  margin-left: 100px;
+  width: 80%;
+  height: 200px;
+ 
+  border-radius: 20px;
+  text-align: center;
+  overflow-y:auto;
+background-color: #ffb3b3;
+}
+
+#footer {
+  padding-top: 6px;
+  margin-top: 6px;
+  width: 100%;
+  height: 100px;
+  text-align: center;
+
+}
