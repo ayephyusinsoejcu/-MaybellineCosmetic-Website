@@ -17,7 +17,7 @@ A PHP + MySQL e-commerce web application for a cosmetics store, with a customer-
 
 - PHP (PDO for database access)
 - MySQL / MariaDB
-- HTML, CSS ([W3.CSS](https://www.w3schools.com/w3css/)), Font Awesome
+- HTML, CSS, Font Awesome
 
 ## Project Structure
 
